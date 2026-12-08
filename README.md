@@ -86,11 +86,17 @@ Dhanalakshmi Srinivasan Engineering College · 2022–2026 · CGPA 8.5/10
 ## 06 / GitHub activity
 
 <div align="center">
-  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Venkadeshwaran-dev&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="40%" alt="Repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkadeshwaran-dev&layout=compact&theme=tokyonight&hide_border=true" />
-  <img width="75%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=Venkadeshwaran-dev&theme=tokyonight&hide_border=true" />
-  <img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Venkadeshwaran-dev&theme=tokyo-night&hide_border=true&area=true" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Venkadeshwaran-dev&theme=tokyonight" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Venkadeshwaran-dev&theme=tokyonight" width="48%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Venkadeshwaran-dev&theme=tokyonight" width="48%" />
+
+<img src="https://streak-stats.demolab.com?user=Venkadeshwaran-dev&theme=tokyonight&hide_border=true" width="70%" />
+
 </div>
+
 
 ## 07 / Let's connect
 
@@ -98,7 +104,7 @@ I am open to entry-level software development opportunities, collaborative proje
 
 <div align="center">
 
-**[Portfolio](https://portfolio-five-blush-63.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/venkadeshwaran-palanivel/) · [Email](mailto:venkadeshpalanivel12@gmail.com)**
+**[Portfolio](https://portfolio-five-blush-63.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/venkadeshwaranp/) · [Email](mailto:venkadeshpalanivel12@gmail.com)**
 
 *Learn with curiosity. Build with purpose. Improve with consistency.*
 
