@@ -6,7 +6,7 @@
   <img alt="Python, Full Stack Development and Data Analytics" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0891B2&center=true&vCenter=true&width=480&lines=Aspiring+Full+Stack+Developer;Python+%26+Data+Analytics;Building+Practical+Solutions;Always+Learning%2C+Always+Building" />
   <p>
     <a href="https://portfolio-five-blush-63.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore_my_work-0891B2?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-    <a href="https://www.linkedin.com/in/venkadeshwaran-palanivel/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="https://www.linkedin.com/in/venkadeshwaranp/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="mailto:venkadeshpalanivel12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   </p>
   <img alt="Open to opportunities" src="https://img.shields.io/badge/Open_to-Entry_Level_IT_Roles-238636?style=flat-square" />
