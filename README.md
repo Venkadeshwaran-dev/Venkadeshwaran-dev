@@ -91,7 +91,7 @@ Dhanalakshmi Srinivasan Engineering College · 2022–2026 · CGPA 8.5/10
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Venkadeshwaran-dev&theme=tokyonight" width="48%" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Venkadeshwaran-dev&theme=tokyonight" width="48%" />
+
 
 <img src="https://streak-stats.demolab.com?user=Venkadeshwaran-dev&theme=tokyonight&hide_border=true" width="70%" />
 
